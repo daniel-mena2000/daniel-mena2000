@@ -7,7 +7,7 @@
 </p>
 
 
- [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=20000&pause=1000&color=00F7CC&background=1D145F00&center=falso&vCenter=falso&width=435&lines=S+k+i+l+l++s)](https://git.io/typing-svg) 
+ [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=20000&pause=1000&color=00F7CC&background=1D145F00&center=falso&vCenter=falso&width=435&lines=S+k+i+l+l++s)](https://git.io/typing-svg)
 
 
 
@@ -47,10 +47,11 @@
 
 
  <div align="center">
-<img width="300" height="300" alt="ts3" src="https://github.com/user-attachments/assets/e31e2955-f74d-4e09-b7a7-1d784dd8f4d0" />
- 
+  <img src="https://raw.githubusercontent.com/daniel-mena2000/daniel-menaIm/master/img/tspixel.gif" alt="TS" width="300" height="300" />
+
 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daniel-mena2000&theme=transparent" />
+
 </div>
 
 </p>
